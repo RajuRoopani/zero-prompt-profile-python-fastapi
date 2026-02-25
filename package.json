@@ -1,0 +1,18 @@
+{
+  "name": "zero-prompt-profile-python-fastapi",
+  "version": "0.1.0",
+  "description": "zero-prompt profile: Python / FastAPI conventions, Ruff linting hook, Pydantic v2 patterns",
+  "type": "module",
+  "files": [
+    "profile.json",
+    "CLAUDE.md",
+    "settings.json",
+    "hooks/"
+  ],
+  "keywords": ["zero-prompt", "claude-code", "fastapi", "python", "profile"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RajuRoopani/zero-prompt-profile-python-fastapi"
+  }
+}

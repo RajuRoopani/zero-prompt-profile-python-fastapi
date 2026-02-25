@@ -1,0 +1,11 @@
+{
+  "name": "python-fastapi",
+  "displayName": "Python / FastAPI",
+  "description": "Opinionated conventions for FastAPI services: Pydantic v2, async patterns, repository pattern, Ruff linting on every file write.",
+  "version": "0.1.0",
+  "tags": ["python", "fastapi", "pydantic", "async", "api"],
+  "compatibleStacks": ["fastapi", "django", "flask", "python"],
+  "hooks": {
+    "PostToolUse": ["hooks/lint-check.sh"]
+  }
+}
